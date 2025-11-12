@@ -1,0 +1,87 @@
+# ========================
+# Java & Build Files
+# ========================
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Compiled source #
+###################
+*.com
+*.dll
+*.exe
+*.o
+*.so
+
+# Package Files #
+#################
+*.7z
+*.dmg
+*.gz
+*.iso
+*.tar
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+*.bak
+*.pid
+
+# ========================
+# IntelliJ IDEA
+# ========================
+.idea/
+*.iml
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+.kotlin
+
+# ========================
+# Eclipse
+# ========================
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+# ========================
+# NetBeans
+# ========================
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+# ========================
+# VS Code
+# ========================
+.vscode/
+
+# ========================
+# macOS
+# ========================
+.DS_Store
+
+# ========================
+# Gradle / Maven
+# ========================
+/build/
+/target/
+/.gradle/
+/mvnw
+mvnw.cmd
+!gradle/wrapper/gradle-wrapper.jar
