@@ -1,16 +1,14 @@
 package player;
 
 import enemy.Enemy;
+import game.AttacksManager;
 import utility.Box;
 
+import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 
 public abstract class Player {
-    public Player(String name) {
-        this.name = name;
-    }
-
     protected String name;
     protected int attack;
     protected int defense;
@@ -21,6 +19,11 @@ public abstract class Player {
     protected int mana = 100;
     protected int level = 1;
     protected int gold = 0;
+    protected ArrayList<AttacksManager> attackMoves;
+
+    public Player(String name) {
+        this.name = name;
+    }
 
     public abstract void attack(Enemy enemy);
 
@@ -34,17 +37,16 @@ public abstract class Player {
     public void takeDamage(int damage) {
     }
 
-    ;
 
     public void gainXP(int amount) {
     }
 
-    ;
-
     public void levelUp() {
     }
 
-    ;
+    public boolean isAlive() {
+        return health > 0;
+    }
 
     public void displayStats() {
         var statsData = Map.of(
@@ -61,15 +63,9 @@ public abstract class Player {
         Box.boxen("Your Stats", stats);
     }
 
-    ;
-
     public void restoreHealth(int amount) {
     }
 
-    ;
-
     public void restoreMana(int amount) {
     }
-
-    ;
 }
