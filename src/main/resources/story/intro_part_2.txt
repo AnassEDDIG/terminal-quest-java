@@ -1,0 +1,30 @@
+The forest stills as your name echoes through the ancient trees…
+
+"Well then, {playerName}…"
+
+A circle of glowing runes forms beneath your feet.
+From the light, three silhouettes take shape — each a different destiny.
+
+A deep, echoing voice whispers through the air:
+
+"Three paths await you. Choose the one that resonates with your spirit…"
+
+──────────────── ⚔️ PATHS OF DESTINY ⚔️ ────────────────
+
+1 — **The Knight 🛡️**
+A stalwart guardian.
+Strength, honor, and unbreakable resilience.
+
+2 — **The Mage 🔮**
+A master of arcane forces.
+Fragile in body, unstoppable in magic.
+
+3 — **The Ranger 🏹**
+Silent, swift, and deadly.
+Strikes before the enemy even senses danger.
+
+─────────────────────────────────────────────
+
+"Choose wisely, {playerName}… your fate begins now."
+
+Enter the number of your chosen destiny:
